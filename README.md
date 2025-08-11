@@ -3,12 +3,6 @@ I personally no longer believe that decryption is the way.
 see: https://article.talesoftibia.com/469/1  
 But will keep this up for anyone interested.  
 
-# DNA Alignment analysis
-
-I've used Biochemistry libraries with python to create sequence analysis to better find standalone numbers.  
-It's usually used for DNA sequence research.  
-It gives some very interesting data for 469, see [alignments](./dna_alignment_analysis/alignment_analysis/markdown/)
-
 # 469
 
 469 is a language found in Tibia. Created in 2001, it's about 21 years old and still have not been solved.  
@@ -41,75 +35,7 @@ If you are on mobile you might want to disable line-wrapping, otherwise the .txt
 
 ![Image](https://user-images.githubusercontent.com/25346191/159171793-b59687e5-3740-4488-9c22-848e421a2beb.png)
 
-## Knightmare NPC
-3478 67 90871 97664 3466 0 345!
-
-## [Chayenne reply](https://forum.portaltibia.com.br/topic/11420-entrevista-com-chayenne/?tab=comments#comment-142246)
-
-Interview in 2009 with a content designer:
-
-Q: "What about the Beholder language? People are dying to understand it. What you can say about it?"
-
-A: "114514519485611451908304576512282177 :) 6612527570584 xD"
-
-## Avar Tar
-These sentences don't seem to appear much in the hellgate books. Avar tar is known for bragging and telling lies, so I do not think that this is true 469 nor relevant
-
-> Avar Tar: 29639 46781! 9063376290 3222011 677 80322429 67538 14805394, 6880326 677 63378129 337011 72683 149630 4378! 453 639 578300 986372 2953639!  
-> Avar Tar: I know it's rather short, but still, this poem I like best.
-
-## [The Evil Eye](https://tibia.fandom.com/wiki/The_Evil_Eye)
-
-Inferior creatures, bow before my power! 
-
-653768764!
-
-## [Elder Bonelord](https://tibia.fandom.com/wiki/Elder_Bonelord)
-
-Inferior creatures, bow before my power!
-
-Let me take a look at you!
-
-659978 54764!
-
-653768764!
-
-## [Spirit Grounds](https://tibia.fandom.com/wiki/Spirit_Grounds) has a _potential_ insight into 469.  
-
-![image](https://user-images.githubusercontent.com/25346191/170830331-85536046-698f-4ea6-95d4-a641e11ef05f.png)
-
-> Player: unpronouncable  
-> The Gate Keeper: The nearest you may come to is Zg'!kch of Cthle-ZüuKh'lkrlxchwr.  
-> Player: Zg'!kch  
-> The Gate Keeper: Really! No need to be rude.  
-
-> The Gate Keeper: Zgk'ch Cthlhg drch, sire.
-
-
-## [15.04.2020 poll](https://www.tibia.com/community/?subtopic=polls&page=show&questionaireid=1009)
-
-> **When the veils of shrouded truths are lifted, who can stand?**
-
-A:	
-```
-01010100 01101000 01100101 01110011 01100101 00100000 01100001 01110010 01100101 01101110 
-00100111 01110100 00100000 01110100 01101000 01100101 00100000 01110111 01101111 01110010 
-01100100 01110011 00100000 01111001 01101111 01110101 00100111 01110010 01100101 00100000 
-01101100 01101111 01101111 01101011 01101001 01101110 01100111 00100000 01100110 01101111
-01110010 00101110
-```
-B:	BOQOT" O(J-"L J-T )^X" XU-T )T JT(O~X°  
-C:	663 902073 7223 67538 467 80097
-
----
-
-A: These aren’t the words you’re looking for.
-
-B: (Deepling’s language)  
-Pronounciation: Roqoh oljent jeh dakn kweh dh jhlosk!  
-Meaning:        Nonbelievers defy the narrow path to undersea!  
-
-C: ???
+# In-game references
 
 ## [A Wrinkled Bonelord](https://tibia.fandom.com/wiki/A_Wrinkled_Bonelord) - Hellgate Librarian
 He guards the library.
@@ -154,13 +80,102 @@ Mathemagic:
 
 This sequence appears in tetranacci sequence. 
 
+## [Elder Bonelord](https://tibia.fandom.com/wiki/Elder_Bonelord)
+
+Inferior creatures, bow before my power!
+
+Let me take a look at you!
+
+659978 54764!
+
+653768764!
+
+## [The Evil Eye](https://tibia.fandom.com/wiki/The_Evil_Eye)
+
+Inferior creatures, bow before my power! 
+
+653768764!
+
+## Avar Tar
+These sentences don't seem to appear much in the hellgate books. Avar tar is known for bragging and telling lies, so I do not think that this is true 469 nor relevant
+
+> Avar Tar: 29639 46781! 9063376290 3222011 677 80322429 67538 14805394, 6880326 677 63378129 337011 72683 149630 4378! 453 639 578300 986372 2953639!  
+> Avar Tar: I know it's rather short, but still, this poem I like best.
+
 ## [Wydrin](https://tibia.fandom.com/wiki/Wyrdin)
+
 "<mutters> Could the language of bonelords be the invention of some madman?"
+
+## Knightmare NPC
+
+3478 67 90871 97664 3466 0 345!
+
+## Hellgate matrix
+
+In Hellgate exists a 4x4 matrix which people have long thought to be related to 469, though i have found no indication for that in the lore.  
+Some time ffter these speculattions by the players, cip changed the number of skulls in the matrix, altering the numbers.  
+
+![image](https://user-images.githubusercontent.com/25346191/160277253-fe60dbf6-00f9-48fc-bcea-1f3bf004c9d0.png)
+
+```
+[1, 1, 1, 1]
+[1, 3, 6, 1]
+[1, 1, 4, 1]
+[4, 6, 1, 1]
+```
+
+## [Spirit Grounds](https://tibia.fandom.com/wiki/Spirit_Grounds) has a _potential_ insight into 469.  
+
+![image](https://user-images.githubusercontent.com/25346191/170830331-85536046-698f-4ea6-95d4-a641e11ef05f.png)
+
+> Player: unpronouncable  
+> The Gate Keeper: The nearest you may come to is Zg'!kch of Cthle-ZüuKh'lkrlxchwr.  
+> Player: Zg'!kch  
+> The Gate Keeper: Really! No need to be rude.  
+
+> The Gate Keeper: Zgk'ch Cthlhg drch, sire.
+
+# External references
+
+## [Chayenne reply](https://forum.portaltibia.com.br/topic/11420-entrevista-com-chayenne/?tab=comments#comment-142246)
+
+Interview in 2009 with a content designer:
+
+Q: "What about the Beholder language? People are dying to understand it. What you can say about it?"
+
+A: "114514519485611451908304576512282177 :) 6612527570584 xD"
+
+## [15.04.2020 poll](https://www.tibia.com/community/?subtopic=polls&page=show&questionaireid=1009)
+
+> **When the veils of shrouded truths are lifted, who can stand?**
+
+A:	
+```
+01010100 01101000 01100101 01110011 01100101 00100000 01100001 01110010 01100101 01101110 
+00100111 01110100 00100000 01110100 01101000 01100101 00100000 01110111 01101111 01110010 
+01100100 01110011 00100000 01111001 01101111 01110101 00100111 01110010 01100101 00100000 
+01101100 01101111 01101111 01101011 01101001 01101110 01100111 00100000 01100110 01101111
+01110010 00101110
+```
+B:	BOQOT" O(J-"L J-T )^X" XU-T )T JT(O~X°  
+C:	663 902073 7223 67538 467 80097
+
+---
+
+A: These aren’t the words you’re looking for.
+
+B: (Deepling’s language)  
+Pronounciation: Roqoh oljent jeh dakn kweh dh jhlosk!  
+Meaning:        Nonbelievers defy the narrow path to undersea!  
+
+C: ???
 
 ## FB Post
 Mirrored image released on official Tibia facebook.
 ![image](https://user-images.githubusercontent.com/25346191/159171824-5b4c34af-da8a-48b1-a793-f216eae2a9c3.png)
 
+
+# Experiments
 
 When reversed we find these numbers:
 ![Reversed](https://user-images.githubusercontent.com/25346191/159171853-9f756942-fe87-4dd9-b87a-d483adf09e74.png)
@@ -280,14 +295,6 @@ There are more formulae in [Demona Library](https://tibia.fandom.com/wiki/Demona
 |-----------------------------------------|
 Notice how these numbers are in pairs, exactly like in the facebook post.. where 43153 (the left number) is bigger than the right number 34783
 
-## Secret Library book
-
-```
-74032 45331 
-```
-
-Notice again, how these came in pairs, with left number being bigger than the right number. (honeminas formula looks crucial)
-
 ## Plotting the pairs
 
 Interesting properties of 469 can be [shown](https://colab.research.google.com/drive/1nx3eDaaP8i2hIbYQc6vEVzR72mxhlviJ?usp=sharing)
@@ -354,23 +361,43 @@ Here i have ctrl+f a sequnce appearing in orange, and highlighted a sequence tha
 
 ![5DxTdCi](https://user-images.githubusercontent.com/25346191/159548231-3d05ba02-2bec-4566-a2c2-8b54a63e2ddd.png)
 
-## More books on the bonelords
+## DNA Alignment analysis
 
-[Beware of the Bonelords](https://tibia.fandom.com/wiki/Beware_of_the_Bonelords_(Book))  
+I've used Biochemistry libraries with python to create sequence analysis to better find standalone numbers.  
+It's usually used for DNA sequence research.  
+It gives some very interesting data for 469, see [alignments](./dna_alignment_analysis/alignment_analysis/markdown/)
 
-[The Bonelord Threat I](https://tibia.fandom.com/wiki/The_Bonelord_Threat_I_(Book))  
-[The Bonelord Threat II](https://tibia.fandom.com/wiki/The_Bonelord_Threat_II_(Book))  
-[The Bonelord Threat III](https://tibia.fandom.com/wiki/The_Bonelords_Threat_III_(Book))  
+## Interesting properties
 
-[Black Knight Gives Up on Humans](https://tibia.fandom.com/wiki/Black_Knight_Gives_Up_on_Humans_(Book))
+It is easy to prove that the books are not uniformly random sequences.
+After some investigation you can spot some patterns like:
 
-[You Cannot Even Imagine](https://tibia.fandom.com/wiki/You_Cannot_Even_Imagine_(Book))  
+### Containing pattern (A--B--C where B is another book)
+```
+895--219727816705121648006586114312889500362496847560199658550649967046726114580036904220464845191188952197712889521959457655236467--21191180
+```
+```
+219727816705121648006586114312889500362496847560199658550649967046726114580036904220464845191188952197712889521959457655236467
+```
 
-> It was me who assisted the great calculator to assemble the bonelords language.
+At least 20 books can be found inside of the remaining 50.
 
-Notice, '*the* great calculator' is a being rather than machine. (a wrinkled bonelord?)  
-The person writing that book is thought to be the mad mage, who teaches us mathmagics, who created the paradox tower which has a direct teleport to Hellgate.
+### Repeating pattern (A--B--B--C--C--A)
+```
+9457--651288950--651288950--036215128895219611436458561145190450911800315--036215128895219611436458561145190450911800315--9457
+```
 
+### Scramble pattern (A--B--C and B--A--C)
+```
+819537243485625108114636467243554600361451912112888304646797278316013451586042158577445451904504215956151353478019288952160199364672431427894--8576594344215956042183024646518009967340579282784350--3151911865128191180035611472611646713646461219785857651972921972781670546711800
+```
+```
+8576594344215956042183024646518009967340579282784350--819537243485625108114636467243554600361451912112888304646797278316013451586042158577445451904504215956151353478019288952160199364672431427894--3151911865128191180035611472611646713646461219785857651972921972781670546711800
+``` 
+
+One can exploit such patterns to find structure inside of the books.
+
+# Books
 
 ## [Hellgate Library](https://tibia.fandom.com/wiki/Hellgate_Library)
 
@@ -455,22 +482,34 @@ In no particular order.
 ```
 65128896721277889438872151288952196180031145727857261185764219709680579636612527570584521765219727830464876515956461141451988997511216151
 ```
+
+## Secret Library book
+
+```
+74032 45331 
+```
+
+Notice again, how these came in pairs, with left number being bigger than the right number. (honeminas formula looks crucial)
+
 ## [Kharos Library](https://tibia.fandom.com/wiki/Liberty_Bay_Libraries#Kharos)
 - Ferumbras Citadel.
 ```
 51595646114145190584521765219727830464879636612527578967212778894388727857261185764217614588952196180031651288899751121615127215196805970
 ```
 
-## Hellgate matrix
+## More books on the bonelords
 
-In Hellgate exists a 4x4 matrix which people have long thought to be related to 469, though i have found no indication for that in the lore.  
-Some time ffter these speculattions by the players, cip changed the number of skulls in the matrix, altering the numbers.  
+[Beware of the Bonelords](https://tibia.fandom.com/wiki/Beware_of_the_Bonelords_(Book))  
 
-![image](https://user-images.githubusercontent.com/25346191/160277253-fe60dbf6-00f9-48fc-bcea-1f3bf004c9d0.png)
+[The Bonelord Threat I](https://tibia.fandom.com/wiki/The_Bonelord_Threat_I_(Book))  
+[The Bonelord Threat II](https://tibia.fandom.com/wiki/The_Bonelord_Threat_II_(Book))  
+[The Bonelord Threat III](https://tibia.fandom.com/wiki/The_Bonelords_Threat_III_(Book))  
 
-```
-[1, 1, 1, 1]
-[1, 3, 6, 1]
-[1, 1, 4, 1]
-[4, 6, 1, 1]
-```
+[Black Knight Gives Up on Humans](https://tibia.fandom.com/wiki/Black_Knight_Gives_Up_on_Humans_(Book))
+
+[You Cannot Even Imagine](https://tibia.fandom.com/wiki/You_Cannot_Even_Imagine_(Book))  
+
+> It was me who assisted the great calculator to assemble the bonelords language.
+
+Notice, '*the* great calculator' is a being rather than machine. (a wrinkled bonelord?)  
+The person writing that book is thought to be the mad mage, who teaches us mathmagics, who created the paradox tower which has a direct teleport to Hellgate.
